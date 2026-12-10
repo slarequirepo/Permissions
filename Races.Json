@@ -1,28 +1,50 @@
+
 {
   "Mahoraga": {
     "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
     "GroupsPermission": [],
-    "conf": {"Ativa": true, "VidaExtra": 3000, "AdaptarApos": 3, "ReducaoAdaptacao": 0.75}
+    "conf": {
+      "Ativa": true,
+      "VidaExtra": 3000,
+      "AdaptarApos": 3,
+      "ReducaoAdaptacao": 0.75
+    }
   },
   "Anjo": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore",  "Jonaslux08"],
+    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
     "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 0.75, "TrocarAnimacoes": true}
+    "conf": {
+      "Ativa": true,
+      "ChanceDesvio": 0.75,
+      "TrocarAnimacoes": true
+    }
   },
   "Kaioshin": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore",  "Jonaslux08"],
+    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
     "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 0.8, "TrocarAnimacoes": true}
+    "conf": {
+      "Ativa": true,
+      "ChanceDesvio": 0.8,
+      "TrocarAnimacoes": true
+    }
   },
   "Hakaishin": {
     "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
     "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 1, "TrocarAnimacoes": true}
+    "conf": {
+      "Ativa": true,
+      "ChanceDesvio": 1,
+      "TrocarAnimacoes": true
+    }
   },
   "Pequeno": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore",  "Jonaslux08"],
+    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
     "GroupsPermission": [],
-    "conf": {"Ativa": true, "Escala": 0.8, "ChanceEscudo": 0.6}
+    "conf": {
+      "Ativa": true,
+      "Escala": 0.8,
+      "ChanceEscudo": 0.6
+    }
   },
   "Uchiha": {
     "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
@@ -37,14 +59,23 @@
     }
   },
   "Glitch": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore",  "Jonaslux08"],
+    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
     "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 0.3, "TrocarAnimacoes": false}
+    "conf": {
+      "Ativa": true,
+      "ChanceDesvio": 0.3,
+      "TrocarAnimacoes": false
+    }
   },
   "Instinto": {
     "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
     "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 1, "TrocarAnimacoes": false, "TrocarRoupas": false}
+    "conf": {
+      "Ativa": true,
+      "ChanceDesvio": 1,
+      "TrocarAnimacoes": false,
+      "TrocarRoupas": false
+    }
   },
   "MajinBoo": {
     "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
@@ -73,6 +104,17 @@
   "Corvo": {
     "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
     "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 0.9, "TrocarAnimacoes": true}
+    "conf": {
+      "Ativa": true,
+      "ChanceDesvio": 0.9,
+      "TrocarAnimacoes": true
+    }
+  },
+  "Elfo": {
+    "Players": ["GIqTXvPQArG", "RORONA_ZORO31317", "Alt_nicolasmotaflore", "sonecarlk333"],
+    "GroupsPermission": [],
+    "conf": {
+      "Ativa": true
+    }
   }
 }
