@@ -76,7 +76,7 @@
     "GroupsPermission": [],
     "conf": {"Ativa": true, "ChanceDesvio": 0.9, "TrocarAnimacoes": true}
   },
-  "Elfo": {
+  "Elfos": {
     "Players": ["GIqTXvPQArG", "RORONA_ZORO31317", "Alt_nicolasmotaflore", "sonecarlk333"],
     "GroupsPermission": [],
     "conf": {"Ativa": true}
