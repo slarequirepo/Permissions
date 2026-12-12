@@ -77,7 +77,7 @@
     "conf": {"Ativa": true, "ChanceDesvio": 0.9, "TrocarAnimacoes": true}
   },
   "Elfos": {
-    "Players": ["GIqTXvPQArG", "RORONA_ZORO31317", "Alt_nicolasmotaflore", "sonecarlk333", Canelasweca""],
+    "Players": ["GIqTXvPQArG", "RORONA_ZORO31317", "Alt_nicolasmotaflore", "sonecarlk333", "Canelasweca"],
     "GroupsPermission": [],
     "conf": {"Ativa": true}
   }
