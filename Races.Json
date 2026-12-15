@@ -1,84 +1,213 @@
 
 {
-  "Mahoraga": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true, "VidaExtra": 3000, "AdaptarApos": 3, "ReducaoAdaptacao": 0.75}
-  },
-  "Anjo": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore",  "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 0.75, "TrocarAnimacoes": true}
-  },
-  "Kaioshin": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore",  "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 0.8, "TrocarAnimacoes": true}
-  },
-  "Hakaishin": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 1, "TrocarAnimacoes": true}
-  },
-  "Pequeno": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore",  "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true, "Escala": 0.8, "ChanceEscudo": 0.6}
-  },
-  "Uchiha": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {
-      "Ativa": true,
-      "AlcanceCopia": 40,
-      "JanelaCopia": 20,
-      "CooldownFalha": 1,
-      "CooldownCopia": 3,
-      "TeclaCopiar": "H"
+  "Permissions": {
+    "GIqTXvPQArG": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
+    },
+    "sonecarlk333": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
+    },
+    "RORONA_ZORO31317": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
+    },
+    "soledad441409": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
+    },
+    "bctsgxdgc": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
+    },
+    "Jonaslux08": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Ceifador"
+      ],
+      "TransformPermission": false,
+      "OtherPermission": false
+    },
+    "Canelasweca": {
+      "Races": [
+        "Elfos"
+      ],
+      "TransformPermission": false,
+      "OtherPermission": false
+    },
+    "Raihnocra1200": {
+      "Races": [],
+      "TransformPermission": true,
+      "OtherPermission": true
+    },
+    "soy_morenin123y": {
+      "Races": [
+        "Ceifador"
+      ],
+      "TransformPermission": false,
+      "OtherPermission": false
     }
   },
-  "Glitch": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore",  "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 0.3, "TrocarAnimacoes": false}
-  },
-  "Instinto": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 1, "TrocarAnimacoes": false, "TrocarRoupas": false}
-  },
-  "MajinBoo": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {
+  "RaceSettings": {
+    "Mahoraga": {
       "Ativa": true,
-      "ChanceEscudo": 0.35,
-      "CooldownAbsorver": 8,
-      "TamanhoBlob": 30,
-      "TeclaAbsorver": "R",
-      "TrocarAnimacoes": true,
-      "TrocarRoupas": true,
-      "RemoverAcessorios": true
+      "VidaExtra": 3000,
+      "AdaptarApos": 3,
+      "ReducaoAdaptacao": 0.75
+    },
+    "Anjo": {
+      "Ativa": true,
+      "DodgeChance": 75,
+      "Clothes": false,
+      "BodyColors": false
+    },
+    "Kaioshin": {
+      "Ativa": true,
+      "DodgeChance": 80,
+      "Clothes": false,
+      "BodyColors": false
+    },
+    "Hakaishin": {
+      "Ativa": true,
+      "DodgeChance": 100,
+      "Clothes": true,
+      "BodyColors": false,
+      "Particles": true
+    },
+    "Pequeno": {
+      "Ativa": true,
+      "Scale": 0.8,
+      "ShieldChance": 0.6
+    },
+    "Uchiha": {
+      "Ativa": true,
+      "DodgeChance": 0,
+      "CopyRange": 40,
+      "CopyWindow": 20,
+      "FailureCooldown": 1,
+      "CopyCooldown": 3,
+      "CopyKey": "H",
+      "Clothes": false,
+      "BodyColors": false,
+      "NoAccessories": true
+    },
+    "Glitch": {
+      "Ativa": true,
+      "DodgeChance": 30,
+      "Clothes": true,
+      "BodyColors": false
+    },
+    "Instinto": {
+      "Ativa": true,
+      "DodgeChance": 100,
+      "Sound": "rbxassetid://78708505318595",
+      "SoundLooped": true,
+      "SoundPitch": 0.75,
+      "Particles": true,
+      "Clothes": false,
+      "BodyColors": false,
+      "NoAccessories": true
+    },
+    "MajinBoo": {
+      "Ativa": true,
+      "ShieldChance": 0.35,
+      "AbsorbCooldown": 8,
+      "BlobSize": 30,
+      "AbsorbKey": "R",
+      "Clothes": true,
+      "BodyColors": true,
+      "NoAccessories": true
+    },
+    "Corvo": {
+      "Ativa": true,
+      "DodgeChance": 90,
+      "Clothes": true,
+      "BodyColors": false
+    },
+    "Elfos": {
+      "Ativa": true
+    },
+    "Ceifador": {
+      "Ativa": true
     }
   },
-  "Ceifador": {
-    "Players": ["soy_morenin123y", "GIqTXvPQArG", "sonecarlk333", "soledad441409", "RORONA_ZORO31317", "Alt_nicolasmotaflore", "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {
-      "Ativa": true,
-      "ChanceDesvio": 0.8,
-      "TrocarAnimacoes": true,
-      "TrocarRoupas": true
-    }
-  },
-  "Corvo": {
-    "Players": ["GIqTXvPQArG", "sonecarlk333", "RORONA_ZORO31317", "soledad441409", "Alt_nicolasmotaflore", "Jonaslux08"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true, "ChanceDesvio": 0.9, "TrocarAnimacoes": true}
-  },
-  "Elfos": {
-    "Players": ["GIqTXvPQArG", "RORONA_ZORO31317", "Alt_nicolasmotaflore", "sonecarlk333", "Canelasweca"],
-    "GroupsPermission": [],
-    "conf": {"Ativa": true}
-  }
+  "GeneralSettings": {}
 }
