@@ -43,6 +43,10 @@
     "GojoV2": {
       "Tier": 2000,
       "Nicks": []
+    },
+    "Giorno": {
+      "Tier": 300,
+      "Nicks": []
     }
   }
 }
