@@ -78,25 +78,25 @@
       "vel": 0.2,
       "volume": 1
     },
-    "Eu vou lhe pegar": {
+    "eu vou lhe pegar": {
       "som": "rbxassetid://100496102114196",
       "texto": "Eu vou lhe pegar, #######, Eu vou lhe pegar",
       "vel": 0.6,
       "volume": 10
     },
-    "Cuidado": {
+    "cuidado": {
       "som": "rbxassetid://106382842680516",
       "texto": "Cuidado com ####, cuidado com ##",
       "vel": 0.4,
       "volume": 1
     },
-    "Aham": {
+    "aham": {
       "som": "rbxassetid://79078841064743",
       "texto": "Aham sei",
       "vel": 1,
       "volume": 1
     },
-    "HAHA2": {
+    "haha": {
       "som": "rbxassetid://133312610824902",
       "texto": "HAHAHAHAHAAAAAA",
       "vel": 0.6,
