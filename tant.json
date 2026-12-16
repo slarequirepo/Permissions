@@ -1,7 +1,8 @@
+
 {
   "permissoes": [
     "GIqTXvPQArG",
-    "nick2",
+    "0_0denis10",
     "sonecarlk333"
   ],
   "taunts": {
@@ -94,11 +95,6 @@
       "texto": "Aham sei",
       "vel": 1,
       "volume": 1
-    },
-    "Haha1": {
-      "texto": "HAHAHAHAHAAAAAA",
-      "vel": 0.6,
-      "volume": 10
     },
     "HAHA2": {
       "som": "rbxassetid://133312610824902",
