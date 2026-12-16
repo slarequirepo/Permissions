@@ -1,3 +1,4 @@
+
 {
   "permissoes": [
     "GIqTXvPQArG",
@@ -76,6 +77,35 @@
       "texto": "Ainhoo, nobruzera apelao",
       "vel": 0.2,
       "volume": 1
+    },
+    "Eu vou lhe pegar": {
+      "som": "rbxassetid://100496102114196",
+      "texto": "Eu vou lhe pegar, #######, Eu vou lhe pegar",
+      "vel": 0.6,
+      "volume": 10
+    },
+    "Cuidado": {
+      "som": "rbxassetid://106382842680516",
+      "texto": "Cuidado com ####, cuidado com ##",
+      "vel": 0.4,
+      "volume": 1
+    },
+    "Aham": {
+      "som": "rbxassetid://79078841064743",
+      "texto": "Aham sei",
+      "vel": 1,
+      "volume": 1
+    },
+    "Haha1": {
+      "texto": "HAHAHAHAHAAAAAA",
+      "vel": 0.6,
+      "volume": 10
+    },
+    "HAHA2": {
+      "som": "rbxassetid://133312610824902",
+      "texto": "HAHAHAHAHAAAAAA",
+      "vel": 0.6,
+      "volume": 10
     }
   }
 }
