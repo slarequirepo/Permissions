@@ -1,37 +1,114 @@
 {
   "Permissions": {
     "GIqTXvPQArG": {
-      "Races": ["Mahoraga", "Anjo", "Kaioshin", "Hakaishin", "Pequeno", "Uchiha", "Glitch", "Instinto", "MajinBoo", "Corvo", "Elfos", "Ceifador"],
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
       "TransformPermission": true,
       "OtherPermission": true
     },
     "sonecarlk333": {
-      "Races": ["Mahoraga", "Anjo", "Kaioshin", "Hakaishin", "Pequeno", "Uchiha", "Glitch", "Instinto", "MajinBoo", "Corvo", "Elfos", "Ceifador"],
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
       "TransformPermission": true,
       "OtherPermission": true
     },
     "RORONA_ZORO31317": {
-      "Races": ["Mahoraga", "Anjo", "Kaioshin", "Hakaishin", "Pequeno", "Uchiha", "Glitch", "Instinto", "MajinBoo", "Corvo", "Elfos", "Ceifador"],
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
       "TransformPermission": true,
       "OtherPermission": true
     },
     "soledad441409": {
-      "Races": ["Mahoraga", "Anjo", "Kaioshin", "Hakaishin", "Pequeno", "Uchiha", "Glitch", "Instinto", "MajinBoo", "Corvo", "Ceifador"],
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Ceifador"
+      ],
       "TransformPermission": true,
       "OtherPermission": true
     },
     "bctsgxdgc": {
-      "Races": ["Mahoraga", "Anjo", "Kaioshin", "Hakaishin", "Pequeno", "Uchiha", "Glitch", "Instinto", "MajinBoo", "Corvo", "Ceifador"],
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Ceifador"
+      ],
       "TransformPermission": true,
       "OtherPermission": true
     },
     "Jonaslux08": {
-      "Races": ["Mahoraga", "Anjo", "Kaioshin", "Hakaishin", "Pequeno", "Uchiha", "Glitch", "Instinto", "MajinBoo", "Corvo", "Ceifador"],
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Ceifador"
+      ],
       "TransformPermission": false,
       "OtherPermission": false
     },
     "Canelasweca": {
-      "Races": ["Elfos"],
+      "Races": [
+        "Elfos"
+      ],
       "TransformPermission": false,
       "OtherPermission": false
     },
@@ -41,12 +118,27 @@
       "OtherPermission": true
     },
     "soy_morenin123y": {
-      "Races": ["Ceifador"],
+      "Races": [
+        "Ceifador"
+      ],
       "TransformPermission": false,
       "OtherPermission": false
     },
     "Arthursintonia24": {
-      "Races": ["Mahoraga", "Anjo", "Kaioshin", "Hakaishin", "Pequeno", "Uchiha", "Glitch", "Instinto", "MajinBoo", "Corvo", "Elfos", "Ceifador"],
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
       "TransformPermission": true,
       "OtherPermission": true
     }
