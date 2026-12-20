@@ -66,6 +66,7 @@
         "Instinto",
         "MajinBoo",
         "Corvo",
+        "Elfos",
         "Ceifador"
       ],
       "TransformPermission": true,
@@ -83,6 +84,7 @@
         "Instinto",
         "MajinBoo",
         "Corvo",
+        "Elfos",
         "Ceifador"
       ],
       "TransformPermission": true,
@@ -125,6 +127,42 @@
       "OtherPermission": false
     },
     "Arthursintonia24": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
+    },
+    "Mr_Tesoura": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
+    },
+    "TranChaucrwc46513": {
       "Races": [
         "Mahoraga",
         "Anjo",
