@@ -179,6 +179,24 @@
       ],
       "TransformPermission": true,
       "OtherPermission": true
+    },
+    "Naqui199": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
     }
   },
   "RaceSettings": {
