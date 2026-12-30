@@ -53,6 +53,24 @@
       ],
       "TransformPermission": true,
       "OtherPermission": true
+    },
+    "inmzihbbasb": {
+      "Races": [
+        "Mahoraga",
+        "Anjo",
+        "Kaioshin",
+        "Hakaishin",
+        "Pequeno",
+        "Uchiha",
+        "Glitch",
+        "Instinto",
+        "MajinBoo",
+        "Corvo",
+        "Elfos",
+        "Ceifador"
+      ],
+      "TransformPermission": true,
+      "OtherPermission": true
     }
   },
   "RaceSettings": {
